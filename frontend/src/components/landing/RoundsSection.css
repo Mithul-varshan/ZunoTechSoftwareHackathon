@@ -1,0 +1,307 @@
+.rounds__header {
+  max-width: 760px;
+  margin-bottom: 3rem;
+}
+
+.rounds__stepper {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-lg);
+  background: rgba(16, 22, 38, 0.55);
+  border: 1px solid var(--border-subtle);
+}
+
+.rounds__stepper-track {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.rounds__stepper-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-violet));
+  box-shadow: 0 0 16px rgba(66, 133, 255, 0.55);
+  transform-origin: left center;
+}
+
+.rounds__step-pill {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  background: rgba(8, 11, 20, 0.85);
+  border: 1px solid var(--border-subtle);
+  text-align: left;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.rounds__step-pill:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-2px);
+}
+
+.rounds__step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, rgba(66, 133, 255, 0.25), rgba(139, 92, 246, 0.25));
+  color: #FFFFFF;
+  border: 1px solid rgba(66, 133, 255, 0.4);
+  flex-shrink: 0;
+}
+
+.rounds__step-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-blue);
+}
+
+.rounds__step-name {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.rounds__timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  padding-left: 2.5rem;
+}
+
+.rounds__spine {
+  position: absolute;
+  left: 11px;
+  top: 24px;
+  bottom: 24px;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.rounds__spine-progress {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, var(--accent-blue), var(--accent-violet), var(--accent-cyan));
+  transform-origin: top center;
+}
+
+.round-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(160deg, rgba(22, 31, 54, 0.72) 0%, rgba(12, 17, 30, 0.84) 100%);
+  border: 1px solid var(--border-subtle);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.round-card:hover {
+  border-color: rgba(66, 133, 255, 0.35);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.round-card__node {
+  position: absolute;
+  left: -2.5rem;
+  top: 2.25rem;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 2px solid var(--accent-blue);
+  box-shadow: 0 0 18px rgba(66, 133, 255, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.round-card__node-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-violet);
+}
+
+.round-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.75rem;
+}
+
+.round-card__code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--accent-blue);
+  margin-bottom: 0.35rem;
+}
+
+.round-card__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.3vw, 1.9rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.round-card__tagline {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #C4B5FD;
+  margin-top: 0.35rem;
+}
+
+.round-card__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.45rem;
+}
+
+.round-card__schedule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+}
+
+.round-card__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.round-card__col-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.round-card__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.round-card__list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.round-card__list-icon {
+  margin-top: 0.2rem;
+  color: var(--accent-blue);
+  flex-shrink: 0;
+}
+
+.round-card__criteria-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.round-card__criterion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(66, 133, 255, 0.08);
+  border: 1px solid rgba(66, 133, 255, 0.2);
+  font-size: 0.86rem;
+  color: #E2E8F0;
+}
+
+.round-card__footer {
+  margin-top: 1.75rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: #82B1FF;
+}
+
+@media (max-width: 900px) {
+  .rounds__stepper {
+    grid-template-columns: 1fr;
+  }
+
+  .rounds__stepper-track {
+    display: none;
+  }
+
+  .round-card__body {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .round-card__meta {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .rounds__timeline {
+    padding-left: 1.75rem;
+  }
+
+  .round-card__node {
+    left: -1.75rem;
+    width: 20px;
+    height: 20px;
+  }
+
+  .rounds__spine {
+    left: 9px;
+  }
+}
+

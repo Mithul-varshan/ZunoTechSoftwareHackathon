@@ -1,0 +1,27 @@
+.final-cta__panel {
+  position: relative;
+  border-radius: var(--radius-xl);
+  padding: clamp(3rem, 7vw, 5.5rem) clamp(1.75rem, 5vw, 4rem);
+  text-align: center;
+  background: radial-gradient(ellipse 80% 70% at 50% 0%, rgba(66, 133, 255, 0.22), rgba(16, 22, 38, 0.92) 70%);
+  border: 1px solid rgba(66, 133, 255, 0.32);
+  overflow: hidden;
+  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.6);
+}
+
+.final-cta__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  max-width: 18ch;
+  margin: 0 auto 1.2rem;
+}
+
+.final-cta__sub {
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  color: var(--text-secondary);
+  margin-bottom: 2.25rem;
+}
+

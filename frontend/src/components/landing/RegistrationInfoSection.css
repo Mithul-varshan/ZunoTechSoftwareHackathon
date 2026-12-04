@@ -1,0 +1,122 @@
+.reg-info__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.reg-info__facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.reg-info__fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  background: rgba(16, 22, 38, 0.55);
+  border: 1px solid var(--border-subtle);
+}
+
+.reg-info__fact-icon {
+  color: var(--accent-blue);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.reg-info__fact-text {
+  font-size: 0.92rem;
+  color: #E2E8F0;
+  line-height: 1.45;
+}
+
+.reg-info__card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  padding: clamp(2rem, 4vw, 3rem);
+  background: linear-gradient(155deg, rgba(66, 133, 255, 0.14) 0%, rgba(16, 22, 38, 0.94) 55%, rgba(139, 92, 246, 0.14) 100%);
+  border: 1px solid rgba(66, 133, 255, 0.4);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55), 0 0 50px rgba(66, 133, 255, 0.15);
+}
+
+.reg-info__card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.5rem;
+}
+
+.reg-info__price-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #82B1FF;
+  margin-bottom: 0.35rem;
+}
+
+.reg-info__price {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.reg-info__price-sub {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.reg-info__checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.reg-info__check-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.95rem;
+  color: #E2E8F0;
+}
+
+.reg-info__cta {
+  width: 100%;
+}
+
+.reg-info__terms-note {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.reg-info__terms-note a {
+  color: #82B1FF;
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .reg-info__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .reg-info__facts {
+    grid-template-columns: 1fr;
+  }
+}
+
